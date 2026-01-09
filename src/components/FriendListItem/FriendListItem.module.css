@@ -1,0 +1,33 @@
+.friendCard {
+    width: 120px;
+    padding: 12px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 0px;
+}
+
+.name {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #000000;
+}
+
+.status {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.online {
+    color: green;
+}
+
+.offline {
+    color: red;
+}

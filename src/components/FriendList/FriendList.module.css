@@ -1,0 +1,15 @@
+.friendList {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: #ffffff 15px solid;
+    background-color: #ffffff;
+    border-radius: 8px;
+
+}
+
+.friendItem {
+    list-style: none;
+}
